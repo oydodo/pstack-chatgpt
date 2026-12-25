@@ -1,0 +1,4 @@
+interface:
+  display_name: "Why"
+  short_description: "Investigate the evidence behind design decisions"
+  default_prompt: "Use $why to find why this design choice was made."

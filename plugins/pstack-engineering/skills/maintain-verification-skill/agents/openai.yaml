@@ -1,0 +1,7 @@
+interface:
+  display_name: "Maintain Verification Skill"
+  short_description: "Audit feature maps against live behavior"
+  default_prompt: "Use $maintain-verification-skill to audit this verification skill against the app."
+
+policy:
+  allow_implicit_invocation: false

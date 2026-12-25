@@ -1,0 +1,15 @@
+{
+  "name": "pstack-chatgpt",
+  "interface": {
+    "displayName": "PStack ChatGPT"
+  },
+  "plugins": [
+    {
+      "name": "pstack-engineering",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pstack-engineering"
+      }
+    }
+  ]
+}

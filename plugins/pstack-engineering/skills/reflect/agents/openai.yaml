@@ -1,0 +1,7 @@
+interface:
+  display_name: "Reflect"
+  short_description: "Turn session findings into skill improvements"
+  default_prompt: "Use $reflect to review this session for durable improvements."
+
+policy:
+  allow_implicit_invocation: false

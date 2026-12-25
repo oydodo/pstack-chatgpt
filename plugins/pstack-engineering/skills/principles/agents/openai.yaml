@@ -1,0 +1,4 @@
+interface:
+  display_name: "Principles"
+  short_description: "Apply the 21 PStack engineering principles"
+  default_prompt: "Use $principles to evaluate this refactor using the relevant engineering principles."

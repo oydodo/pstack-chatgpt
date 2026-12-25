@@ -1,0 +1,6 @@
+interface:
+  display_name: Sharpen
+  short_description: Deepen the task without expanding scope
+  default_prompt: Use $sharpen to rewrite this prompt to make it deeper, not bigger.
+policy:
+  allow_implicit_invocation: false

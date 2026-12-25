@@ -1,0 +1,31 @@
+{
+  "interface": {
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "Use principles to review this engineering decision.",
+      "Use architect to design before implementing.",
+      "Use how and why to explain this subsystem."
+    ],
+    "developerName": "oydodo (unofficial port)",
+    "displayName": "PStack",
+    "longDescription": "A skills-only, unofficial ChatGPT adaptation of PStack. Includes 18 portable fork skills plus in-your-own-words, reframe, and sharpen from Cursor PStack upstream, with 21 original engineering principles, with native invocation policies and tool-aware fallbacks. No new app, external server, or credentials required. Original work by Lauren Tan (poteto), portable fork by Justin Rankin. Some workflows require existing authorized tools or agents.",
+    "shortDescription": "21 engineering skills",
+    "capabilities": []
+  },
+  "name": "pstack-engineering",
+  "version": "0.2.1",
+  "description": "Unofficial ChatGPT adaptation of finografic/pstack and Cursor PStack upstream: 21 original engineering, reasoning and writing skills with 21 on-demand engineering principles.",
+  "author": {
+    "name": "oydodo"
+  },
+  "keywords": [
+    "engineering",
+    "architecture",
+    "verification",
+    "technical-writing"
+  ],
+  "homepage": "https://github.com/oydodo/pstack-chatgpt",
+  "repository": "https://github.com/oydodo/pstack-chatgpt",
+  "license": "MIT",
+  "skills": "./skills"
+}

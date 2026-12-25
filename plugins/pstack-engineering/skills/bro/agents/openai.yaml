@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bro"
+  short_description: "Restate an explanation in plain language"
+  default_prompt: "Use $bro to restate your last answer in plain language."
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: Maintain Formal Verification Skill
+  short_description: Keep formal verification aligned with code
+  default_prompt: Use $maintain-formal-verification-skill for the requested task.
+policy:
+  allow_implicit_invocation: false

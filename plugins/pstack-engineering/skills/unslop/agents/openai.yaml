@@ -1,4 +1,6 @@
 interface:
-  display_name: "Unslop"
-  short_description: "Remove patterns of generic AI-written prose"
-  default_prompt: "Use $unslop to edit this draft for natural, concise writing."
+  display_name: Unslop
+  short_description: Remove patterns of generic AI-written prose
+  default_prompt: Use $unslop to edit this draft for natural, concise writing.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: Ketchup Video
+  short_description: Create a short visual recap of recent work
+  default_prompt: Use $ketchup-video for the requested task.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: Ketchup
+  short_description: Summarize recent changes and pending decisions
+  default_prompt: Use $ketchup for the requested task.
+policy:
+  allow_implicit_invocation: false

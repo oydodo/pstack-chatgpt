@@ -1,7 +1,6 @@
 interface:
-  display_name: "TDD"
-  short_description: "Reproduce bugs with a failing test first"
-  default_prompt: "Use $tdd to fix this bug with a regression test first."
-
+  display_name: TDD
+  short_description: Reproduce bugs with a failing test first
+  default_prompt: Use $tdd to fix this bug with a regression test first.
 policy:
   allow_implicit_invocation: false

@@ -1,0 +1,363 @@
+[
+  {
+    "name": "architect",
+    "manual": true,
+    "upstream_blob_sha1": "0c1a1338ff46497bf9086abab9dd9c44d244cd66",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "arena",
+    "manual": true,
+    "upstream_blob_sha1": "e908a7c6221cdb06d381b4621e265745955d4b2d",
+    "compatibility": "Use real authorized subagents only. Default to the current host's available model choices; do not pass Cursor model slugs or promise Claude/Gemini diversity. If multiple independent runners are unavailable, compare separately developed candidates yourself and label the result as a single-agent comparison, not an arena or cross-vendor judge.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "automate-me",
+    "manual": true,
+    "upstream_blob_sha1": "d22dd320f0638ea7adc90cee58a3a0fa6e07201f",
+    "compatibility": "Use authorized chat/project history, never broad private transcript filesystem searches. Locate or draft the user's existing mode skill via ChatGPT's skill authoring workflow; ask for approval before editing or installing. Use available question UI, and never claim missing history was read.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "benchmark-checklist",
+    "manual": true,
+    "upstream_blob_sha1": "88546fa684c003625a13d61b975ced97b8fcb90e",
+    "compatibility": "Use equivalent available system metrics and profiling tools; if the execution or measuring environment is unavailable, distinguish inference from measured evidence.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "blast-radius",
+    "manual": true,
+    "upstream_blob_sha1": "1f5c95140597b8aa42fadf165e1aa0bca01639ff",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "bro",
+    "manual": true,
+    "upstream_blob_sha1": "b1701b778639c08bfc306291d70170c525c66a68",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "correct",
+    "manual": true,
+    "upstream_blob_sha1": "c45e06f48a0982ae19f92c6e83a8cd05988097a3",
+    "compatibility": "Read only authorized project history and user-provided examples. Do not invent past mistakes or alter unrelated repositories; any write or test must stay in the requested scope.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "create-formal-verification-skill",
+    "manual": true,
+    "upstream_blob_sha1": "92f7aa4fa966b857dd7fcc994b3c59650767c878",
+    "compatibility": "Use real available model checkers and project files. Generate a draft only if the required runtime cannot be run; cannot label a formal property proven without the actual checker.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "create-verification-skill",
+    "manual": true,
+    "upstream_blob_sha1": "140d033a001e8d27acd14b06004506c43053b199",
+    "compatibility": "Use the host-supported project skill directory rather than .cursor/skills; if the requested target is a personal ChatGPT skill, use the supported skill authoring workflow. Use only real available UI, CLI and file tools, and verify the actual artifact.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "figure-it-out",
+    "manual": true,
+    "upstream_blob_sha1": "625a53c4d8be54dcca071952859aeaa1e0ccff9c",
+    "compatibility": "Use the installed sibling skills and available task-list tooling. No permission to create commits, PRs, worktrees, or run agents is implied; when tools are missing, keep the same gates and record unverified gaps.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "how",
+    "manual": true,
+    "upstream_blob_sha1": "dbddbecf2a911a5216c3a611f20bf95db809a938",
+    "compatibility": "Map Task to the host's available authorized read-only agent. If unavailable, perform the supplied exploration brief directly and say the explanation was not independently delegated.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "in-your-own-words",
+    "manual": true,
+    "upstream_blob_sha1": "4b2a476a9017863032c8dba9d12f0a2026943292",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "interrogate",
+    "manual": true,
+    "upstream_blob_sha1": "169f5b478f4cb53a4c5ab6046576034b4b07cfe8",
+    "compatibility": "Use actual authorized independent reviewers and real reproductions. If only one model family is available, state that limitation; if no agents are available, run an explicitly labeled self-review. Never invent a panel or model.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "ketchup",
+    "manual": true,
+    "upstream_blob_sha1": "9eef27f92f8029137a7bfa7378305b075df9dc4f",
+    "compatibility": "Use the currently visible conversation and only authorized history, artifacts and agent outputs. Do not claim access to unavailable messages or create side effects.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "ketchup-video",
+    "manual": true,
+    "upstream_blob_sha1": "c0c614288dea9f413a418064d7e7d37791dd9e5e",
+    "compatibility": "Use available video rendering tools and validate the real artifact; provide the original text fallback if video creation is not supported. No fabricated screenshots or timings.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "maintain-formal-verification-skill",
+    "manual": true,
+    "upstream_blob_sha1": "5d2f7f2228a3b771ca5b03124fc265ddfc53c5fc",
+    "compatibility": "Actual checker execution and authorized repo access are prerequisites. Report unavailable tools or uncovered code rather than asserting a proof or filing an unauthorized PR.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "maintain-verification-skill",
+    "manual": true,
+    "upstream_blob_sha1": "a2680b91fead45a0b4963d8c367a854956bea59d",
+    "compatibility": "Use actual project skill paths. If authorized subagents are unavailable, inspect features sequentially and report that limitation. A changed result requires verified live behavior, not an unapproved PR.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "make-bot-ui",
+    "manual": true,
+    "upstream_blob_sha1": "446342ca35a46af771271e0cd901354a61997589",
+    "compatibility": "This is an upstream Grok/Cursor webhook integration, not a native ChatGPT webhook API. Run it only if the user explicitly requests such an integration and has the actual authorized routine, credential mechanism and hosting. Do not invent update_state, SendToUser, a sender key, or an endpoint; never request secrets in chat. Do not install Tailscale, expose services, change networking, or execute the installer without required permissions. If prerequisites are absent, explain what is blocked; a draft is not a working integration.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "no-comments",
+    "manual": true,
+    "upstream_blob_sha1": "1789564454c627cb8d4ee8580822d7e368cef122",
+    "compatibility": "Use references/comment-sicko.md as the upstream reviewer prompt with an authorized available agent. If absent, apply the prompt yourself, label the review non-independent, and keep edits in scope.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "no-prose",
+    "manual": true,
+    "upstream_blob_sha1": "fb8360ac759260d643a7e66bfb97d9ed2b7d07b4",
+    "compatibility": "Scope the audit to authorized agent-facing files. Use an actual independent evaluator where available; otherwise report ablation as unverified. Do not delete or weaken rules merely because no test is available.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "poteto-help",
+    "manual": true,
+    "upstream_blob_sha1": "62d7b73db5306800761025fd969cac52354ac6b6",
+    "compatibility": "ChatGPT installs this skills-only plugin through Plugins; GitHub marketplace sync is configured by workspace admins. The Cursor setup/custom-mode directions below are upstream reference, not ChatGPT instructions. Resolve sibling skills through the installed catalog, and principle-* through the principles index. Do not recommend unavailable tools as if present. Upstream links are pinned to the source revision.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "poteto-mode",
+    "manual": true,
+    "upstream_blob_sha1": "82a1941713eb18905b93f7c5b2004664f6722898",
+    "compatibility": "The original workflow below is for Cursor. In ChatGPT/Codex, use the actual tool and permission surface and the user's authorization. Replace Cursor-specific Task with supported agents only if allowed; use worker.md and references/poteto-agent.md as the brief. Never claim another vendor/model, a deploy, PR, commit, automation, API, or a cursor-team-kit capability that did not actually occur. Map missing control-ui/control-cli, deslop, Bugbot, shipping and background tools to real host equivalents only if available; otherwise report the blocked step. Use principles for the 24 leaf rules. All playbooks and worker instructions inherit these constraints, including permission and confirmation rules. No autonomy phrase expands authorization.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "color",
+      "disable-model-invocation",
+      "icon"
+    ]
+  },
+  {
+    "name": "recall",
+    "manual": true,
+    "upstream_blob_sha1": "a4ce69d2516715d7205867072d3e00d399fb3419",
+    "compatibility": "Use authorized conversation/project retrieval and connected records instead of assuming ~/.cursor transcript paths or gh exist. Search only the scoped workspace/topic; if historical access is absent, disclose it. Use the why skill for shared evidence; no fabricated history.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "reflect",
+    "manual": true,
+    "upstream_blob_sha1": "e7bcc3aa18174a4103fdafdf947c8098cc0d8e16",
+    "compatibility": "Use the visible and authorized active conversation. If the full transcript is inaccessible, report that limit. Present proposed edits and wait for explicit approval; use the host's supported skill-management workflow, without editing a plugin cache or pushing.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "reframe",
+    "manual": true,
+    "upstream_blob_sha1": "57a219851a939cfb1ee46ed74b20a5196a983539",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "setup-pstack",
+    "manual": false,
+    "upstream_blob_sha1": "7358536071ed21b257da26adc1aec452c3d46466",
+    "compatibility": "This upstream setup configures Cursor's local rule, not ChatGPT. On ChatGPT, enumerate only actually available models and supported settings; explain roles and propose a budget/model mapping without inventing IDs or cross-vendor availability. Do not write ~/.cursor/rules from a ChatGPT-only task or claim that a global ChatGPT model setting has been changed. Store a mapping only through a real supported, user-authorized configuration mechanism; otherwise return the proposed mapping and label persistence unsupported.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": []
+  },
+  {
+    "name": "sharpen",
+    "manual": true,
+    "upstream_blob_sha1": "2a03402b704012a626e9351b4db9c05cfd3afd20",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "show-me-your-work",
+    "manual": true,
+    "upstream_blob_sha1": "bf64d5de06efce56152c4a6030a084213c69b228",
+    "compatibility": "Resolve the bundled log.sh relative to this skill. Use only the active scoped conversation or authorized transcript. Cross-vendor review requires real access; mark same-family or self-audit honestly. Do not claim a commit or review that did not occur.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "statechart",
+    "manual": true,
+    "upstream_blob_sha1": "700c456cc9d63e5dc29dcf25a9f1dfc4f9bccbd3",
+    "compatibility": "The original runtime sources are bundled, but TLC/Java/Lean/mise and Node/Bun/Deno need a real authorized executor. Do not install tools or use network without authorization. A diagram alone is not proof; mark unavailable checker results unverified. Upstream test fixtures are available at the pinned source, not embedded in this plugin.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "swarm",
+    "manual": true,
+    "upstream_blob_sha1": "cf1deb77e2c7b83f9bda0551430ea166bf062977",
+    "compatibility": "Use the host's actual authorized parallel-agent mechanism and current available models. Do not pass Cursor-only Task parameters or unverified model IDs. If agents are unavailable, run independent scope slices sequentially, report the loss of independence, and do not call it a parallel swarm.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "tdd",
+    "manual": true,
+    "upstream_blob_sha1": "ca6f24c963001d9d518db2936dfe3d12f29b4e94",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "teach",
+    "manual": true,
+    "upstream_blob_sha1": "6146b65c4543af52c2693e844fc0ac4e4c010fae",
+    "compatibility": "Load the installed how and why skills, and preserve their separate evidence and limits. No assumed independent agent or model availability.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "technical-writing",
+    "manual": true,
+    "upstream_blob_sha1": "6f53776d935064370738bebe79f9fc8f39987ade",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "typescript-best-practices",
+    "manual": true,
+    "upstream_blob_sha1": "e1e5aa7c97ed39c425d60d933a96424a3f14539e",
+    "compatibility": "Apply only within the original path scope: TypeScript .ts and .tsx files. Resolve the type-system-discipline leaf through principles.",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "paths",
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "unslop",
+    "manual": true,
+    "upstream_blob_sha1": "583fe48499c8f8f71bd2deef4228d1f0129c03c7",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  },
+  {
+    "name": "why",
+    "manual": true,
+    "upstream_blob_sha1": "99397830ddc11c8d7118272a4a3b2e59c8803891",
+    "compatibility": "General host-compatibility note only",
+    "original_body_retained": true,
+    "removed_vendor_metadata": [
+      "disable-model-invocation"
+    ]
+  }
+]

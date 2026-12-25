@@ -1,0 +1,6 @@
+interface:
+  display_name: Benchmark Checklist
+  short_description: Verify performance measurement claims
+  default_prompt: Use $benchmark-checklist for the requested task.
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/cursor/plugins",
+  "path": "pstack",
+  "commit": "3f7f415a493a0d5d42c8a178469f0146e8e7f6a1",
+  "functional_skills": 36,
+  "principles": 24,
+  "native_entries": 37,
+  "excluded_from_package": [
+    "skills/statechart/scripts/test/** (443 test fixtures and source tests; use pinned upstream checkout for the full suite)",
+    "docs/guide/images/** (guide illustrations; linked from upstream docs)"
+  ],
+  "policy": "Human review before merging upstream changes; do not automatically import unreviewed instructions."
+}

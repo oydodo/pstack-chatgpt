@@ -1,7 +1,6 @@
 interface:
-  display_name: "Architect"
-  short_description: "Compare software designs before coding"
-  default_prompt: "Use $architect to design the module boundaries before implementation."
-
+  display_name: Architect
+  short_description: Compare software designs before coding
+  default_prompt: Use $architect to design the module boundaries before implementation.
 policy:
   allow_implicit_invocation: false

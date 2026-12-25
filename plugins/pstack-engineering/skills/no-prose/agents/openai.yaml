@@ -1,0 +1,6 @@
+interface:
+  display_name: No Prose
+  short_description: Replace agent-facing prose with enforceable rules
+  default_prompt: Use $no-prose for the requested task.
+policy:
+  allow_implicit_invocation: false

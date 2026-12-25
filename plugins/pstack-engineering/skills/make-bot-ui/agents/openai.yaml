@@ -1,0 +1,6 @@
+interface:
+  display_name: Make Bot Ui
+  short_description: Design a UI that wakes an authorized bot
+  default_prompt: Use $make-bot-ui for the requested task.
+policy:
+  allow_implicit_invocation: false

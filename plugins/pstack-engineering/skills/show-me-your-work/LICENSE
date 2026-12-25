@@ -1,12 +1,6 @@
 MIT License
 
 Copyright (c) 2026 Lauren Tan
-Copyright (c) 2026 Justin Rankin
-
-The original work is by Lauren Tan / poteto (https://github.com/poteto),
-published at https://github.com/cursor/plugins under pstack/.
-Subsequent modifications in this repository — extraction and harness-neutral
-porting — are by Justin Rankin. See UPSTREAM.md for provenance.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

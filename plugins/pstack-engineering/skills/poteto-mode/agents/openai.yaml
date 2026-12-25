@@ -1,0 +1,6 @@
+interface:
+  display_name: Poteto Mode
+  short_description: Route work using the original PStack playbooks
+  default_prompt: Use $poteto-mode for the requested task.
+policy:
+  allow_implicit_invocation: false

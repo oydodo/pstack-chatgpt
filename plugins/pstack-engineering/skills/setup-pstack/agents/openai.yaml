@@ -1,0 +1,4 @@
+interface:
+  display_name: Setup Pstack
+  short_description: Map model roles to actual host capabilities
+  default_prompt: Use $setup-pstack for the requested task.

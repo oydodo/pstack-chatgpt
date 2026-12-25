@@ -1,19 +1,17 @@
 # PStack for ChatGPT
 
-An unofficial native ChatGPT/Codex skills-only port: 21 skills and 21 engineering principles. No additional MCP server or credentials are needed. Tools and agents required by some workflows depend on the host.
+Unofficial skills-only port of [Cursor PStack](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack). Version 0.3.0 includes all 36 functional skills and 24 original engineering principles, with principles consolidated into one native skill (37 skills total). All latest upstream principle files are byte-exact. The original functional instructions are retained, with a leading host compatibility note and a small set of link adjustments.
 
-## Install and receive updates
+## Install and sync
 
-Workspace administrators: open **Admin > Plugins > Add > Import marketplace**, enter `https://github.com/oydodo/pstack-chatgpt` as Source, leave Path empty (repository root), and use branch `main`. Authorize GitHub if prompted. Open the imported plugin and set its installation policy. The workspace marketplace checks for updates daily; **Sync now** can request a refresh.
+For a new workspace, import this repository as a marketplace: **Admin > Plugins > Add > Import marketplace**, Source `https://github.com/oydodo/pstack-chatgpt`, Path empty, branch main. The existing maintainer workspace should use Path `workspace-sync` to migrate its existing installed plugin without duplication. The native marketplace checks the repository daily. See [official guide](https://learn.chatgpt.com/docs/enterprise/plugin-management).
 
-The repository contains a separate catalog at `workspace-sync` for migrating the maintainer's existing workspace plugin without creating a duplicate. Other workspaces should import the root catalog instead. The migration ID is a resource identifier, not an access grant.
+## Source of truth
 
-## Source and maintenance
+Cursor's `pstack/` at the commit recorded in UPSTREAM.json is the sole upstream source, replacing the older finografic fork. COMPATIBILITY.json records each skill's adaptation. All shipped script dependencies and referenced text resources are retained; upstream statechart test fixtures and documentation illustrations are linked at their source instead of bundled.
 
-- 18 portable skills: [finografic/pstack](https://github.com/finografic/pstack/tree/629dc5ea1c816031125231ca1c647afbc57d2e63).
-- Three additional skills (in-your-own-words, reframe, sharpen): [Cursor PStack](https://github.com/cursor/plugins/tree/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1/pstack).
-- Original work: Lauren Tan / poteto; portable fork: Justin Rankin. MIT license retained in each skill directory.
+The latest upstream makes all 36 functional skills explicit-only except setup-pstack; the principles index is implicitly available. Use the named skills explicitly in chat. Cursor model-specific orchestration, local model configuration and Grok webhook routines are conditional, not guaranteed in ChatGPT. The setup-pstack and make-bot-ui skills describe the original workflow and stop when the required host capability is absent. Formal proofs require their actual runtimes. No blind external-tool installation or fabricated cross-model result.
 
-All original skill bodies and principle files are retained; the compatible 18-skill edition adds limited host-specific notes where needed. Explicit-only invocation flags are represented in native OpenAI agent metadata.
+## Update
 
-To update, review upstream changes, preserve or revise compatibility notes as needed, keep license notices, bump both manifest versions together, validate the skill inventory and merge to main. ChatGPT syncs this repository, not the two upstream repositories directly. Upstream changes should be reviewed before merging. See OpenAI's [marketplace sync guide](https://learn.chatgpt.com/docs/enterprise/plugin-management).
+Review upstream changes before accepting them. Refresh the pinned source, adapt host-specific instructions, validate the package, bump both manifests and merge to main. Once the workspace marketplace is connected, ChatGPT syncs this branch automatically. Upstream updates are not automatically trusted or merged.

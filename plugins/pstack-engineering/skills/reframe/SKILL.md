@@ -1,8 +1,9 @@
 ---
 name: reframe
-description: "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
+description: Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.
 ---
 
+> **ChatGPT compatibility (read first):** Use only the actual host tools, available data and user-authorized scope. Cursor-specific tool names, model slugs, paths, slash commands and permissions below are upstream reference, not automatically available in ChatGPT. Resolve sibling skills through the installed catalog; resolve principle-<name> through the principles index and read the full leaf reference. Substitute a real host equivalent only when it exists; otherwise state the limitation. Never simulate a tool result or claim an unperformed action. All supporting scripts and references inherit these limits.
 Teach the operator the expert words for what they are building. Start from their own files, code and description, not a summary.
 
 If their description could name more than one problem, first list the two or three problems it could be, each with the one term that names it and the sign that would tell it apart from the others. Then teach the words for the most likely one and say why you picked it.

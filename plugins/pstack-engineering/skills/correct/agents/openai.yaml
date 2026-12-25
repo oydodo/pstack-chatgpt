@@ -1,0 +1,6 @@
+interface:
+  display_name: Correct
+  short_description: Prevent repeated mistakes with structural fixes
+  default_prompt: Use $correct for the requested task.
+policy:
+  allow_implicit_invocation: false

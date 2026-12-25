@@ -3,7 +3,7 @@
   "author": {
     "name": "oydodo"
   },
-  "description": "Unofficial ChatGPT adaptation of finografic/pstack and Cursor PStack upstream: 21 original engineering, reasoning and writing skills with 21 on-demand engineering principles.",
+  "description": "Unofficial ChatGPT port of latest Cursor PStack: 36 functional skills and 24 on-demand engineering principles (37 native skill entries).",
   "extensions": {
     "com.openai": {
       "interface": {
@@ -15,8 +15,8 @@
         ],
         "developerName": "oydodo (unofficial port)",
         "displayName": "PStack",
-        "longDescription": "A skills-only, unofficial ChatGPT adaptation of PStack. Includes 18 portable fork skills plus in-your-own-words, reframe, and sharpen from Cursor PStack upstream, with 21 original engineering principles, with native invocation policies and tool-aware fallbacks. No new app, external server, or credentials required. Original work by Lauren Tan (poteto), portable fork by Justin Rankin. Some workflows require existing authorized tools or agents.",
-        "shortDescription": "21 engineering skills"
+        "longDescription": "Native skills-only ChatGPT adaptation of Cursor PStack, with 36 functional skills and 24 original engineering principles consolidated into one index. Original author: Lauren Tan (poteto). Cursor-only and external workflows require real host capabilities and are not claimed to be equivalent. No new external MCP server is required.",
+        "shortDescription": "36 skills + 24 principles"
       }
     }
   },
@@ -30,5 +30,5 @@
   "license": "MIT",
   "name": "pstack-engineering",
   "repository": "https://github.com/oydodo/pstack-chatgpt",
-  "version": "0.2.1"
+  "version": "0.3.0"
 }

@@ -1,7 +1,6 @@
 interface:
-  display_name: "Recall"
-  short_description: "Recover recent working context with evidence"
-  default_prompt: "Use $recall to recall where we left off on this project."
-
+  display_name: Recall
+  short_description: Recover recent working context with evidence
+  default_prompt: Use $recall to recall where we left off on this project.
 policy:
   allow_implicit_invocation: false

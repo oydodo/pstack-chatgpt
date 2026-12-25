@@ -1,0 +1,6 @@
+interface:
+  display_name: Statechart
+  short_description: Visualize TLA+ state graphs and Lean proofs
+  default_prompt: Use $statechart for the requested task.
+policy:
+  allow_implicit_invocation: false
